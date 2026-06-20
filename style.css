@@ -1,0 +1,206 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+
+background:linear-gradient(
+180deg,
+#FF9933 0%,
+#FF9933 33%,
+#FFFFFF 33%,
+#FFFFFF 66%,
+#138808 66%,
+#138808 100%
+);
+
+min-height:100vh;
+}
+
+/* Header */
+
+.topbar{
+background:linear-gradient(
+90deg,
+#FF9933,
+#FFFFFF,
+#138808
+);
+
+padding:15px 25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.logo{
+font-size:26px;
+font-weight:700;
+}
+
+.version{
+font-size:14px;
+font-weight:600;
+}
+
+/* Toolbar */
+
+.toolbar{
+background:#ffffff;
+padding:10px;
+display:flex;
+gap:5px;
+flex-wrap:wrap;
+align-items:center;
+box-shadow:0 2px 5px rgba(0,0,0,.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.toolbar button,
+.toolbar select,
+.toolbar input[type="text"],
+.toolbar input[type="color"],
+.toolbar input[type="file"]{
+padding:8px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.toolbar button{
+cursor:pointer;
+background:white;
+transition:.2s;
+}
+
+.toolbar button:hover{
+background:#e8e8e8;
+transform:translateY(-2px);
+}
+
+/* Editor */
+
+#editor{
+width:85%;
+min-height:85vh;
+margin:25px auto;
+background:white;
+padding:40px;
+outline:none;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+overflow:auto;
+line-height:1.8;
+}
+
+/* Status Bar */
+
+.statusbar{
+background:#1f2937;
+color:white;
+padding:10px;
+text-align:right;
+position:fixed;
+bottom:0;
+width:100%;
+font-size:14px;
+}
+
+/* Dark Theme */
+
+.dark-mode{
+background:#111827;
+color:white;
+}
+
+.dark-mode .toolbar{
+background:#1f2937;
+}
+
+.dark-mode .toolbar button,
+.dark-mode .toolbar select,
+.dark-mode .toolbar input{
+background:#374151;
+color:white;
+border:1px solid #666;
+}
+
+.dark-mode #editor{
+background:#1f2937;
+color:white;
+}
+
+.dark-mode .statusbar{
+background:#111827;
+}
+
+/* India Theme */
+
+.india-theme{
+background:linear-gradient(
+180deg,
+#FF9933,
+#FFFFFF,
+#138808
+);
+}
+
+/* Header Footer */
+
+.header{
+border-bottom:2px solid #ccc;
+padding:10px;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+.footer{
+border-top:2px solid #ccc;
+padding:10px;
+margin-top:20px;
+}
+
+/* Tables */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin:15px 0;
+}
+
+table td,
+table th{
+border:1px solid #000;
+padding:8px;
+}
+
+/* Images */
+
+img{
+max-width:100%;
+height:auto;
+border-radius:6px;
+}
+
+/* Highlight */
+
+mark{
+background:yellow;
+padding:2px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#999;
+border-radius:10px;
+}

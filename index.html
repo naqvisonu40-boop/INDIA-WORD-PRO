@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🇮🇳 INDIA WORD PRO v2.0</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- PDF Export -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- DOCX Import -->
+<script src="https://unpkg.com/mammoth/mammoth.browser.min.js"></script>
+
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo">🇮🇳 INDIA WORD PRO</div>
+    <div class="version">Professional Edition v2.0</div>
+</header>
+
+<div class="toolbar">
+
+    <button onclick="format('bold')"><b>B</b></button>
+    <button onclick="format('italic')"><i>I</i></button>
+    <button onclick="format('underline')"><u>U</u></button>
+
+    <select id="fontName" onchange="changeFont()">
+        <option>Arial</option>
+        <option>Calibri</option>
+        <option>Times New Roman</option>
+        <option>Verdana</option>
+        <option>Georgia</option>
+        <option>Tahoma</option>
+    </select>
+
+    <select id="fontSize" onchange="changeFontSize()">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option selected>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+    </select>
+
+    <input type="color" onchange="changeColor(this.value)">
+
+    <button onclick="alignText('justifyLeft')">Left</button>
+    <button onclick="alignText('justifyCenter')">Center</button>
+    <button onclick="alignText('justifyRight')">Right</button>
+
+    <button onclick="insertList()">List</button>
+
+    <button onclick="undo()">Undo</button>
+    <button onclick="redo()">Redo</button>
+
+    <button onclick="saveDoc()">Save</button>
+    <button onclick="printDoc()">Print</button>
+    <button onclick="exportPDF()">PDF Export</button>
+
+    <button onclick="insertTable()">Table</button>
+
+    <input type="text" id="findInput" placeholder="Find">
+    <input type="text" id="replaceInput" placeholder="Replace">
+
+    <button onclick="findWord()">Find</button>
+    <button onclick="replaceWord()">Replace</button>
+
+    <button onclick="toggleDarkMode()">Dark Mode</button>
+
+    <select onchange="changeTheme(this.value)">
+        <option value="default">Default Theme</option>
+        <option value="dark">Dark Theme</option>
+        <option value="india">India Theme</option>
+    </select>
+
+    <button onclick="zoomIn()">Zoom +</button>
+    <button onclick="zoomOut()">Zoom -</button>
+
+    <button onclick="addHeader()">Header</button>
+    <button onclick="addFooter()">Footer</button>
+
+    <button onclick="insertPageNumber()">Page No</button>
+
+    <button onclick="fullScreenEditor()">Full Screen</button>
+
+    <input type="file" id="imageUpload" accept="image/*">
+    <input type="file" id="docxUpload" accept=".docx">
+
+</div>
+
+<div id="editor" contenteditable="true" spellcheck="true">
+<h2>Welcome to INDIA WORD PRO</h2>
+<p>Start typing here...</p>
+</div>
+
+<div class="statusbar">
+    Words: <span id="wordCount">0</span>
+    |
+    Characters: <span id="charCount">0</span>
+    |
+    INDIA WORD PRO v2.0
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
